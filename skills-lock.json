@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "developing-genkit-python": {
+      "source": "genkit-ai/skills",
+      "sourceType": "github",
+      "skillPath": "skills/developing-genkit-python/SKILL.md",
+      "computedHash": "725930d454dbffb6dcb71f5e3860b42a570f3351c175d628180c7ee1df0de788"
+    }
+  }
+}
